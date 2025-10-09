@@ -1,5 +1,11 @@
 
 
+one_book = ['книга1']
+two_books = ['книга1', 'книга2']
+two_same_books = ['книга1', 'книга1']
+long_name_book = ['Добавили одну книгу, но в названии очень много символов']
+empty_book = ['']
+
 collector_book_exist_books_genre = {
     'Книжка': '',
     'Книжка 1': 'Фантастика',

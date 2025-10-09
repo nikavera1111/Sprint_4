@@ -9,11 +9,11 @@ class TestBooksCollector:
     @pytest.mark.parametrize(
             'book_name, len_dict',
             [
-                [['книга1'], 1],
-                [['книга1', 'книга2'], 2],
-                [['книга1', 'книга1'], 1],
-                [['Добавили одну книгу, но в названии очень много символов'], 0],
-                [[''], 0]
+                [one_book, 1],
+                [two_books, 2],
+                [two_same_books, 1],
+                [long_name_book, 0],
+                [empty_book, 0]
             ])
     def test_add_new_book(self, book_name, len_dict, collector):
         for i in book_name:
